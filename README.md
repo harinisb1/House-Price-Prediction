@@ -53,7 +53,8 @@ Future Improvements
 - Improve prediction accuracy.
 
 Dataset Note:
-    this project uses a small illustrative dataset containing 15 sample records for learning and demonstration purposes. It is not real-world housing market data.
+
+    This project uses a small illustrative dataset containing 15 sample records for learning and demonstration purposes. It is not real-world housing market data.
 
 Author
 
